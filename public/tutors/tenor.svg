@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="533" viewBox="0 0 400 533">
+  <rect width="400" height="533" fill="#F1F5F9"/>
+  <circle cx="200" cy="180" r="70" fill="#CBD5E1"/>
+  <path d="M100 533 C100 410 140 360 200 360 C260 360 300 410 300 533" fill="#CBD5E1"/>
+  <text x="200" y="490" font-family="Arial, sans-serif" font-size="18" fill="#64748B" text-anchor="middle">Tenor</text>
+</svg>
